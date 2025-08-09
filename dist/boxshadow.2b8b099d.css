@@ -1,0 +1,23 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-image: linear-gradient(to right, green, #00f);
+}
+
+.box-shadow-container {
+  background-color: #fffc;
+  border-radius: 10px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+  height: 85vh;
+  margin: 50px auto;
+  display: flex;
+  box-shadow: 0 4px 8px #0003;
+}
+/*# sourceMappingURL=boxshadow.2b8b099d.css.map */
